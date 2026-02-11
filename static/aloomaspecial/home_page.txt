@@ -1,0 +1,46 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: large; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">1. How soon can a technician arrive at my home?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We strive for same-day or next-day appointments in most regions across the United States. Our nationwide network is designed to minimize your downtime and address appliance emergencies promptly.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">2. Do you offer a warranty on your repairs?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, we stand behind our workmanship and the parts we install. We provide a comprehensive service guarantee on every job to give you total peace of mind.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">3. Is it worth repairing an older washing machine?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">In many cases, yes. We provide an honest assessment of your machine's condition. If the repair cost is significantly lower than a new unit, fixing a high-quality machine is usually the smarter, more eco-friendly investment.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">4. Do you service all brands of washers and dryers?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. While we specialize in major brands like Samsung, LG, and Whirlpool, our technicians are trained to handle everything from Amana and Maytag to Speed Queen.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">5. What should I do if my washer is leaking?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Unplug the unit and turn off the water supply valves immediately to prevent flooding. Then, call us for a professional fix washing machine service to diagnose the source of the leak and prevent further home damage.</p>
+                <div class="callalooma mx-auto"><a href="tel:href="tel:888-910-4766">Click Here To Call Us (888) 910-4766</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
